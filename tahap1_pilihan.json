@@ -1,0 +1,14 @@
+{
+  "mata": {
+    "kontras": "clahe",
+    "clip_limit": 2.0,
+    "filter": "median",
+    "k_filter": 3
+  },
+  "insang": {
+    "kontras": "clahe",
+    "clip_limit": 2.0,
+    "filter": "median",
+    "k_filter": 3
+  }
+}

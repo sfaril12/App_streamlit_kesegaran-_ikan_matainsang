@@ -1,0 +1,21 @@
+Organ,Set fitur,Model,Akurasi,Simpangan baku
+Mata,A. Dimensi + ukuran file (asli),Decision Tree,0.40968660968660975,0.02569794252713318
+Mata,A. Dimensi + ukuran file (asli),Logistic Regression,0.39886039886039887,0.021547202736397764
+Mata,B. Dimensi setelah normalisasi,Decision Tree,0.4005698005698005,0.022112373688811703
+Mata,B. Dimensi setelah normalisasi,Logistic Regression,0.3886039886039886,0.026640842683899622
+Mata,C. Statistik citra asli,Decision Tree,0.4062678062678063,0.010900926763366955
+Mata,C. Statistik citra asli,Logistic Regression,0.45014245014245013,0.03004313692641383
+Mata,D. Statistik hasil praproses,Decision Tree,0.41595441595441596,0.019902278286692852
+Mata,D. Statistik hasil praproses,Logistic Regression,0.45925925925925926,0.0401052179026046
+Mata,E. Gabungan B + D,Decision Tree,0.42279202279202277,0.02051282051282053
+Mata,E. Gabungan B + D,Logistic Regression,0.4643874643874645,0.04221910781274692
+Insang,A. Dimensi + ukuran file (asli),Decision Tree,0.6643874643874643,0.0055244214899331295
+Insang,A. Dimensi + ukuran file (asli),Logistic Regression,0.5293447293447293,0.05300676799798396
+Insang,B. Dimensi setelah normalisasi,Decision Tree,0.36866096866096865,0.007559258781436805
+Insang,B. Dimensi setelah normalisasi,Logistic Regression,0.36923076923076925,0.006884926480680662
+Insang,C. Statistik citra asli,Decision Tree,0.6786324786324787,0.028739647208931015
+Insang,C. Statistik citra asli,Logistic Regression,0.621082621082621,0.031157203679754546
+Insang,D. Statistik hasil praproses,Decision Tree,0.6934472934472934,0.011048842979866285
+Insang,D. Statistik hasil praproses,Logistic Regression,0.6666666666666667,0.01932287744480132
+Insang,E. Gabungan B + D,Decision Tree,0.7002849002849002,0.013887245136129841
+Insang,E. Gabungan B + D,Logistic Regression,0.7031339031339031,0.025380122451646815

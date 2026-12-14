@@ -1,0 +1,3 @@
+Organ,Citra awal,Rusak,Dibuang (duplikat eksak),Ditandai mirip (dHash),Citra final,Jumlah fold,Data uji per fold,Baseline non-visual tertinggi,Usulan praproses
+Mata,1755,0,0,0,1755,5,319-379,46.4%,clahe + median k=3
+Insang,1755,0,2,6,1753,5,293-394,70.3%,clahe + median k=3

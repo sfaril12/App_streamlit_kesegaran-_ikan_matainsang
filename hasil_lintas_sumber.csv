@@ -1,0 +1,11 @@
+Uji,Model,Akurasi,Simpangan baku,Tebakan mayoritas
+Dalam kecil: Sangat Segar vs Tidak Segar,Decision Tree,0.9244444444444444,0.01274418558080391,0.5037037037037037
+Dalam besar: Sangat Segar vs Tidak Segar,Decision Tree,0.8545454545454547,0.026801008406912304,0.5050505050505051
+Dalam besar: 3 kelas,Decision Tree,0.5990740740740741,0.015930231976004874,0.5416666666666666
+Lintas sumber: latih kecil -> uji besar (SS vs TS),Decision Tree,0.694949494949495,,0.5050505050505051
+Lintas sumber: latih besar -> uji kecil (SS vs TS),Decision Tree,0.5422222222222223,,0.5037037037037037
+Dalam kecil: Sangat Segar vs Tidak Segar,Logistic Regression,0.9170370370370371,0.019542082901145095,0.5037037037037037
+Dalam besar: Sangat Segar vs Tidak Segar,Logistic Regression,0.8606060606060606,0.02424242424242426,0.5050505050505051
+Dalam besar: 3 kelas,Logistic Regression,0.6305555555555555,0.01766554076698047,0.5416666666666666
+Lintas sumber: latih kecil -> uji besar (SS vs TS),Logistic Regression,0.7858585858585858,,0.5050505050505051
+Lintas sumber: latih besar -> uji kecil (SS vs TS),Logistic Regression,0.5525925925925926,,0.5037037037037037

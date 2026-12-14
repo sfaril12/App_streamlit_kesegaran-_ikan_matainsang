@@ -1,0 +1,25 @@
+Organ,Kelas,Filename,Metode mask,Jumlah piksel tepi ROI,Rasio tepi ROI (%)
+mata,Ikan Sangat Segar,IMG_20191111_052153.jpg,Otsu V,3518,11.28
+mata,Ikan Sangat Segar,IMG_20191111_052153.jpg,Otsu V Invers,4309,9.6
+mata,Ikan Sangat Segar,IMG_20191111_052153.jpg,Otsu S,594,5.15
+mata,Ikan Sangat Segar,IMG_20191111_052153.jpg,Otsu S Invers,7229,11.2
+mata,Ikan Segar Biasa,IMG_20191016_064000.jpg,Otsu V,5536,14.79
+mata,Ikan Segar Biasa,IMG_20191016_064000.jpg,Otsu V Invers,3514,6.28
+mata,Ikan Segar Biasa,IMG_20191016_064000.jpg,Otsu S,4951,10.92
+mata,Ikan Segar Biasa,IMG_20191016_064000.jpg,Otsu S Invers,4041,8.51
+mata,Ikan Tidak Segar,IMG_20191018_054734.jpg,Otsu V,9049,13.42
+mata,Ikan Tidak Segar,IMG_20191018_054734.jpg,Otsu V Invers,3778,5.36
+mata,Ikan Tidak Segar,IMG_20191018_054734.jpg,Otsu S,1591,6.01
+mata,Ikan Tidak Segar,IMG_20191018_054734.jpg,Otsu S Invers,11205,10.09
+insang,Ikan Sangat Segar,IMG_20260619_085622.jpg,Otsu V,6758,17.07
+insang,Ikan Sangat Segar,IMG_20260619_085622.jpg,Otsu V Invers,1968,7.61
+insang,Ikan Sangat Segar,IMG_20260619_085622.jpg,Otsu S,2006,8.1
+insang,Ikan Sangat Segar,IMG_20260619_085622.jpg,Otsu S Invers,6699,16.64
+insang,Ikan Segar Biasa,IMG_20260619_104508.jpg,Otsu V,5995,16.01
+insang,Ikan Segar Biasa,IMG_20260619_104508.jpg,Otsu V Invers,1549,5.52
+insang,Ikan Segar Biasa,IMG_20260619_104508.jpg,Otsu S,3039,9.05
+insang,Ikan Segar Biasa,IMG_20260619_104508.jpg,Otsu S Invers,4494,14.53
+insang,Ikan Tidak Segar,IMG20230414093111.jpg,Otsu V,6671,20.62
+insang,Ikan Tidak Segar,IMG20230414093111.jpg,Otsu V Invers,4437,13.42
+insang,Ikan Tidak Segar,IMG20230414093111.jpg,Otsu S,3848,11.76
+insang,Ikan Tidak Segar,IMG20230414093111.jpg,Otsu S Invers,7197,22.35

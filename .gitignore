@@ -1,0 +1,22 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+# Hapus tanda '#' di bawah jika ingin mengecualikan notebook (~43,7 MB) saat push ke GitHub
+# *.ipynb
+
+# Streamlit secrets lokal (jangan pernah di-commit)
+.streamlit/secrets.toml
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
